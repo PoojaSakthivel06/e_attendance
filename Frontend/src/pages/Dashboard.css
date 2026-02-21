@@ -1,0 +1,31 @@
+.dash-page {
+  min-height: 100vh;
+  padding: 50px;
+  background: #f8fafc;
+}
+
+.dash-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.dash-actions {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.dash-actions button {
+  padding: 18px 24px;
+  border-radius: 16px;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dash-actions button:hover {
+  background: #2563eb;
+}

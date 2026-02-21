@@ -1,0 +1,81 @@
+.dashboard-page {
+  min-height: 100vh;
+  padding: 80px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ===== GRADIENT BACKGROUND ===== */
+.dashboard-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    rgba(59, 130, 246, 0.08),
+    rgba(6, 182, 212, 0.06)
+  );
+  z-index: 0;
+}
+
+/* ===== BLOBS (Same as other pages) ===== */
+.dashboard-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  z-index: 0;
+}
+
+.blob-1 {
+  width: 450px;
+  height: 450px;
+  background: rgba(59, 130, 246, 0.25);
+  top: -150px;
+  right: -150px;
+}
+
+.blob-2 {
+  width: 380px;
+  height: 380px;
+  background: rgba(6, 182, 212, 0.25);
+  bottom: -150px;
+  left: -150px;
+}
+
+/* ===== CONTENT CONTAINER ===== */
+.dashboard-content {
+  position: relative;
+  z-index: 1;
+  margin-top: 100px;
+}
+
+/* ===== WELCOME TEXT ===== */
+.dashboard-content h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.dashboard-content p {
+  color: var(--muted);
+  margin-bottom: 40px;
+}
+
+/* ===== START BUTTON ===== */
+.start-btn {
+  padding: 16px 36px;
+  border-radius: 16px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.start-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 50px rgba(59, 130, 246, 0.35);
+}

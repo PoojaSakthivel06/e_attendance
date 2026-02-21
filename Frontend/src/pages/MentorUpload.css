@@ -1,0 +1,70 @@
+/* ===== PAGE WRAPPER ===== */
+.upload-container {
+  min-height: 100vh;
+  padding: 80px 40px;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+/* ===== BACKGROUND GRADIENT ===== */
+.upload-container::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    rgba(59, 130, 246, 0.08),
+    rgba(6, 182, 212, 0.06)
+  );
+  z-index: 0;
+}
+
+/* ===== BLOBS ===== */
+.upload-container::after {
+  content: '';
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  background: rgba(59, 130, 246, 0.25);
+  border-radius: 50%;
+  filter: blur(100px);
+  top: -150px;
+  right: -150px;
+  z-index: 0;
+}
+
+/* ===== CARD ===== */
+.upload-container h1 {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 30px;
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.upload-container input {
+  display: block;
+  margin: 15px auto;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  width: 300px;
+}
+
+.upload-container button {
+  margin-top: 25px;
+  padding: 14px 28px;
+  border-radius: 14px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.upload-container button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(59, 130, 246, 0.35);
+}
